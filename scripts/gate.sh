@@ -250,7 +250,7 @@ else
   cmd="${1:-test}"
   managed_test=""
   [ -f project/Affected.scala ] && managed_test=1
-  log="${GATE_LOG:-$(mktemp -t okay-gate)}"
+  log="${GATE_LOG:-$(mktemp "${TMPDIR:-/tmp}/okay-gate.XXXXXX")}"
 
   # THE BENCH WINDOW (specs/bench-window.md): this gate holds a token
   # while it runs, and waits at its start while a JMH lane is queued —
