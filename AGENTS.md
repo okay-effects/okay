@@ -885,7 +885,9 @@ Skills: `okay-project`, `okay-context`.
   (`okay task context <id>`). Work each task in an `okay-task` subagent
   (prompt: the task id): it starts from `okay task brief <id>` (project
   context + task + task context) and rewrites the task context before it
-  returns. Doing a task yourself, follow the same steps.
+  returns. To work on a task interactively, `okay focus <id>` (`/focus`;
+  `--new "<title>"` creates it): then keep its task context true, not the
+  project context, until `okay focus --clear`.
 - Work: `okay task claim <id>` before starting, `okay task heartbeat <id>`
   while working, `okay note` for decisions, `okay chat append <session> ...`
   for the raw log, `okay doc new bug|issue ...` for findings.

@@ -35,6 +35,17 @@
           }
         ]
       }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "okay hook prompt || true",
+            "timeout": 30
+          }
+        ]
+      }
     ]
   }
 }
