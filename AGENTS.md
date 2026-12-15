@@ -871,3 +871,24 @@ force, all already practiced, none previously written down:
   okay-spark/okay-delta: Hadoop meets JEP 486 on 24+ at RUN time;
   Spark 4.2.0 is fine on 25, pinned there. Read the doc before
   proposing either direction on "bump the JDK".
+
+<!-- okay-project:begin -->
+## Project history (okay-project)
+
+The plan, context and history of this project live in `.okay-project/` and
+are written only through `okay` (the CLI, `.okay-project/bin/okay` when `okay`
+is not on PATH, or the `okay` MCP server). Skills: `okay-project`, `okay-context`.
+
+- Start: `okay context`, `okay sprint`, `okay state` (the SessionStart hook
+  prints them and opens your chat log).
+- Work: `okay task claim <id>` before starting, `okay task heartbeat <id>`
+  while working, `okay note` for decisions, `okay chat append <session> ...`
+  for the raw log, `okay doc new bug|issue ...` for findings.
+- Finish: `okay task close`, `okay doc close`, then rewrite the context with
+  `okay context set --file <path>`.
+- Never edit `.okay-project/journal.jsonl` by hand.
+- Process skills (scrumban, bugs, policy, multi-agent, spec-dev, ...) are in
+  `.agents/plugins/`; read `.agents/plugins/AGENTS.md` for the index. Record
+  their artefacts in okay: boards -> backlog/sprint, BUGS.md -> `bug` docs,
+  claim files -> `okay task claim`, state.json -> `okay state`.
+<!-- okay-project:end -->

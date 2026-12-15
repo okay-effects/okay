@@ -9,6 +9,13 @@
       "args": [
         "scripts/symdex-mcp.sh"
       ]
+    },
+    "okay": {
+      "command": "sh",
+      "args": [
+        "-c",
+        "exec \"${CLAUDE_PROJECT_DIR:-.}\"/.okay-project/bin/okay mcp"
+      ]
     }
   }
 }

@@ -1,0 +1,4 @@
+bin/okay-local
+journal.lock
+snapshot.json
+.hook-state/
