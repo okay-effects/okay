@@ -881,6 +881,11 @@ Skills: `okay-project`, `okay-context`.
 
 - Start: `okay context`, `okay sprint`, `okay state` (the SessionStart hook
   prints them and opens your chat log).
+- Tasks: every task (an okay task, issue or bug) has its own context
+  (`okay task context <id>`). Work each task in an `okay-task` subagent
+  (prompt: the task id): it starts from `okay task brief <id>` (project
+  context + task + task context) and rewrites the task context before it
+  returns. Doing a task yourself, follow the same steps.
 - Work: `okay task claim <id>` before starting, `okay task heartbeat <id>`
   while working, `okay note` for decisions, `okay chat append <session> ...`
   for the raw log, `okay doc new bug|issue ...` for findings.
