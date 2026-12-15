@@ -886,9 +886,11 @@ is not on PATH, or the `okay` MCP server). Skills: `okay-project`, `okay-context
   for the raw log, `okay doc new bug|issue ...` for findings.
 - Finish: `okay task close`, `okay doc close`, then rewrite the context with
   `okay context set --file <path>`.
+- All of `.okay-project/` is project state and is committed (`okay commit`;
+  the session hooks do it at start and end).
 - Never edit `.okay-project/journal.jsonl` by hand.
 - Process skills (scrumban, bugs, policy, multi-agent, spec-dev, ...) are in
   `.agents/plugins/`; read `.agents/plugins/AGENTS.md` for the index. Record
   their artefacts in okay: boards -> backlog/sprint, BUGS.md -> `bug` docs,
-  claim files -> `okay task claim`, state.json -> `okay state`.
+  claim files -> `okay task claim`, facts -> `okay state` (the only fact store).
 <!-- okay-project:end -->

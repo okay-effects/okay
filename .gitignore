@@ -1,5 +1,7 @@
 target/
-.claude
+.claude/*
+!.claude/settings.json
+!.claude/skills/
 .idea/
 .vscode/
 .DS_Store
