@@ -1,0 +1,3 @@
+journal.jsonl merge=okay-journal
+snapshot.json merge=okay-view
+*.md merge=okay-view
