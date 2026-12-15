@@ -875,9 +875,9 @@ force, all already practiced, none previously written down:
 <!-- okay-project:begin -->
 ## Project history (okay-project)
 
-The plan, context and history of this project live in `.okay-project/` and
-are written only through `okay` (the CLI, `.okay-project/bin/okay` when `okay`
-is not on PATH, or the `okay` MCP server). Skills: `okay-project`, `okay-context`.
+The plan, context and history of this project live in `.okay/project/` and
+are written only through `okay` (the CLI, or the `okay` MCP server).
+Skills: `okay-project`, `okay-context`.
 
 - Start: `okay context`, `okay sprint`, `okay state` (the SessionStart hook
   prints them and opens your chat log).
@@ -886,9 +886,9 @@ is not on PATH, or the `okay` MCP server). Skills: `okay-project`, `okay-context
   for the raw log, `okay doc new bug|issue ...` for findings.
 - Finish: `okay task close`, `okay doc close`, then rewrite the context with
   `okay context set --file <path>`.
-- All of `.okay-project/` is project state and is committed (`okay commit`;
+- All of `.okay/project/` is project state and is committed (`okay commit`;
   the session hooks do it at start and end).
-- Never edit `.okay-project/journal.jsonl` by hand.
+- Never edit `.okay/project/journal.jsonl` by hand.
 - Process skills (scrumban, bugs, policy, multi-agent, spec-dev, ...) are in
   `.agents/plugins/`; read `.agents/plugins/AGENTS.md` for the index. Record
   their artefacts in okay: boards -> backlog/sprint, BUGS.md -> `bug` docs,

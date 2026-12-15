@@ -8,7 +8,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR\"/.okay-project/bin/okay hook session-start",
+            "command": "okay hook session-start || true",
             "timeout": 30
           }
         ]
@@ -19,7 +19,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR\"/.okay-project/bin/okay hook stop",
+            "command": "okay hook stop || true",
             "timeout": 30
           }
         ]
@@ -30,7 +30,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR\"/.okay-project/bin/okay hook session-end",
+            "command": "okay hook session-end || true",
             "timeout": 30
           }
         ]
