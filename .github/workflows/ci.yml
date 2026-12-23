@@ -41,6 +41,9 @@ jobs:
           # the diff needs history: the merge base with the branch for a
           # pull request, the previous pushed commit for a push
           fetch-depth: 0
+      # build.sbt builds okay-core from source when okay-core/ is checked out, else wants a published artifact
+      # that does not exist; only okay-core, the other submodule (.agents/plugins) is not needed here
+      - run: git submodule update --init okay-core
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
@@ -82,6 +85,7 @@ jobs:
         platform: [jvm, js, native]
     steps:
       - uses: actions/checkout@v5
+      - run: git submodule update --init okay-core
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
